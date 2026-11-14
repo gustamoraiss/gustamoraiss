@@ -1,73 +1,7 @@
-# 👋 Olá, eu sou o Gustavo!
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0EA5E9,100:38BDF8&height=200&section=header&text=Gustavo%20Morais&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=58" alt="Banner" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&height=40&lines=Desenvolvedor+Full+Stack;Python+e+Flask+no+backend;React+e+Next.js+no+frontend;Sempre+aprendendo+algo+novo" alt="Typing SVG" /> <br /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> </div> <br /> <h2>👨‍💻 Quem sou eu</h2> <pre>class Gustavo:<br>&nbsp;&nbsp;&nbsp;&nbsp;def __init__(self):<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.role = "Desenvolvedor Full Stack"<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.languages = ["Python", "JavaScript", "TypeScript", "Java"]<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.backend = ["Python", "Flask"]<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.frontend = ["JavaScript", "TypeScript", "React", "Next.js"]<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.database = ["PostgreSQL", "SQLite"]<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.workflow = ["Git Flow", "Scrum", "Kanban"]<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.mindset = "Código limpo, entregas contínuas e muita curiosidade"<br><br>&nbsp;&nbsp;&nbsp;&nbsp;def say_hi(self):<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return "Bora construir algo legal juntos? 🚀"</pre> <p> Gosto de criar aplicações modernas, escaláveis e eficientes, indo do <b>backend em Flask</b> até interfaces reativas com <b>React e Next.js</b>. No dia a dia, trabalho com <b>Git/GitHub</b>, Git Flow e <b>metodologias ágeis</b>, sempre buscando qualidade e entregas constantes. </p> <br /> <h2>🛠️ Stack</h2> <div align="center"> <img src="https://skillicons.dev/icons?i=js,ts,py,java,flask,react,nextjs,html,css,postgres,sqlite,git,github,linux&perline=14" alt="Tecnologias" /> </div> <br /> <h2>📊 GitHub em números</h2> <div align="center"> <img height="165" src="https://streak-stats.demolab.com/?user=gustamoraiss&theme=tokyonight&hide_border=true" alt="Streak" /> </div> <br /> <h2>📌 Projetos em destaque</h2> <table> <tr> <th align="left">Projeto</th> <th align="left">O que faz</th> <th align="left">Stack</th> </tr> <tr> <td><a href="https://github.com/gustamoraiss/barbertime"><b>✂️ Barbertime</b></a></td> <td>Agendamento de horários em barbearias.</td> <td><code>Python</code> <code>Flask</code> <code>HTML</code> <code>CSS</code></td> </tr> <tr> <td><a href="https://github.com/gustamoraiss/dashboard-climatico"><b>🌦️ Dashboard climático</b></a></td> <td>Consulta temperatura, umidade e condição do tempo de qualquer cidade via OpenWeatherMap.</td> <td><code>Python</code> <code>Flask</code> <code>API</code></td> </tr> <tr> <td><a href="https://github.com/gustamoraiss/finance-tracker"><b>💰 Finance tracker</b></a></td> <td>Controle financeiro pessoal com registro, categorização e visualização de receitas e despesas.</td> <td><code>Python</code> <code>Flask</code> <code>JavaScript</code> <code>SQLite</code></td> </tr> <tr> <td><a href="https://github.com/gustamoraiss/study-assistant-bot"><b>🤖 Study assistant bot</b></a></td> <td>Bot do Telegram que organiza datas de provas, prazos de trabalhos e tarefas da faculdade.</td> <td><code>Python</code> <code>Telegram Bot API</code> <code>JSON</code></td> </tr> </table> <br /> <h2>📬 Vamos conversar?</h2> <div align="center"> <a href="https://linkedin.com/in/gustamoraiss" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:gustavombdn@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /> </a> <a href="https://instagram.com/gustavombn" target="_blank"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /> </a>
 
-<br />
+<br /><br />
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Desenvolvedor+de+Software;Entusiasta+de+Tecnologia;Criando+solu%C3%A7%C3%B5es+incr%C3%ADveis" alt="Typing SVG" />
-</div>
+<sub>👀 Visitantes do perfil</sub><br /> <img src="https://komarev.com/ghpvc/?username=gustamoraiss&color=38BDF8&style=flat-square" alt="Contador de visitas" />
 
-<br />
-
-### 🚀 Sobre Mim
-
-Sou desenvolvedor focado em criar aplicações modernas, escaláveis e eficientes. Minha atuação abrange tanto o backend quanto o frontend, desenvolvendo serviços em **Python com Flask**, até interfaces reativas e dinâmicas utilizando **JavaScript** com ecossistemas modernos como **React** e **Next.js**.
-
-No dia a dia, utilizo **Git e GitHub** para versionamento de código e boas práticas de fluxo de trabalho (Git Flow), trabalhando em cenários guiados por **Metodologias Ágeis (Scrum/Kanban)** para garantir entregas contínuas e alinhadas com altos padrões de qualidade de software.
-
----
-
-### 📊 Estatísticas do GitHub
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/denvercoder1/github-readme-streak-stats">
-    <img height="165em" src="https://streak-stats.demolab.com/?user=gustamoraiss&theme=tokyonight" />
-  </a>
-</div>
-
----
-
-### 🛠️ Tecnologias e Ferramentas
-
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Linguagens** | `JavaScript` `Python` |
-| **Frontend** | `React` `Next.js` `HTML5` `CSS3` |
-| **Backend** | `Flask` |
-| **Banco de Dados** | `PostgreSQL` |
-| **Ferramentas** | `Git` `Linux` |
-
----
-
-### 📌 Projetos em Destaque
-
-| Projeto | Descrição | Tecnologias | Link |
-| :--- | :--- | :--- | :--- |
-| **Barbertime** | Projeto desenvolvido para agendamento de horário em barbearias. | `Python` `Flask` `HTML & CSS` | https://github.com/gustamoraiss/barbertime |
-| **Dashboard climático** | Aplicação web simples feita com Flask que consulta a temperatura, umidade e condição climática atual de qualquer cidade do mundo, usando a API da OpenWeatherMap. | `Python` `Flask` `HTML & CSS` `API` | https://github.com/gustamoraiss/dashboard-climatico |
-| **Finance tracker** | Sistema de controle financeiro pessoal desenvolvido em Flask e SQLite, com registro, categorização e visualização de receitas e despesas. | `JavaScript` `Python` `Flask` `HTML & CSS` `SQLite` | https://github.com/gustamoraiss/finance-tracker |
-| **Study assistant bot** | A study assistant bot for Telegram built in Python. The bot serves as a personal organizer, helping you keep track of exam dates, assignment deadlines, and college coursework. | `Python` `Python Telegram bot API` `json` | https://github.com/gustamoraiss/finance-tracker |
-
----
-
-### 📬 Vamos nos conectar?
-
-<div align="center">
-  <a href="https://linkedin.com/in/gustamoraiss" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gustavombdn@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://instagram.com/gustavombn" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</div>
-
----
-
-<div align="center">
-  <sub>Visitantes no perfil:</sub><br />
-  <img src="https://komarev.com/ghpvc/?username=gustamoraiss&color=38BDF8&style=flat-square" alt="Contador de Visitas" />
-</div>
+<br /> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0EA5E9,100:0F172A&height=120&section=footer" alt="Footer" /> </div>
